@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nivel 1 - Interacción</title>
+  <style>
+    /* Estilos simples para que se vea ordenado */
+    body { font-family: sans-serif; background-color: #f0f0f0; padding: 20px; }
+    div { background-color: white; padding: 15px; border-radius: 8px; margin-bottom: 15px; }
+    input { margin-right: 10px; }
+    button { cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <h1>Nivel 1: Interacción Básica</h1>
+
+  <div>
+    <h2>Ejercicio 1.3: Saludo Personalizado</h2>
+    <label for="userName">Escribe tu nombre:</label>
+    <input type="text" id="userName" placeholder="Tu nombre">
+    <button onclick="sayHello()">Saludar</button>
+  </div>
+
+  <div>
+    <h2>Ejercicio 1.4: El Doble de un Número</h2>
+    <label for="userNumber">Escribe un número:</label>
+    <input type="number" id="userNumber" placeholder="Ej. 5">
+    <button onclick="calculateDouble()">Calcular Doble</button>
+  </div>
+
+
+  <script>
+    // =========================================
+    // NIVEL 1 — Interacción (JS)
+    // =========================================
+
+    // 1.3) Saludo Personalizado
+    // - Completa la función 'sayHello'.
+    // - Debe leer el valor del input 'userName'.
+    // - Debe mostrar un alert() como: "¡Hola, [Nombre]! Bienvenido."
+          // Tu código aquí
+      // Pista: usa document.getElementById("userName").value
+    function sayHello() {
+        let userName = document.getElementById("userName").value;
+        alert(`Hola, ${userName}! Bienvenido`);
+        }
+
+    // 1.4) El Doble de un Número
+    // - Completa la función 'calculateDouble'.
+    // - Debe leer el valor del input 'userNumber'.
+    // - ¡Importante! Debe convertir ese valor a un número.
+    // - Debe calcular el doble y mostrar un alert() como: "El doble de 5 es 10."
+          // Tu código aquí
+      // Pista: usa Number(document.getElementById("userNumber").value)
+    function calculateDouble() {
+    let userNumber = document.getElementById("userNumber").value;
+    let dobleNumber = Number(userNumber * 2) 
+    alert(`El doble de ${userNumber} es ${dobleNumber}`)
+    }
+
+  </script>
+  <script src=script6.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-color: rgba(33, 150, 243, 1);
+    --secondary-color: rgba(3, 169, 244, 1);
+    --text-color: rgba (33, 33, 33, 1);
+}
+
+body{
+    background-color: var(--secondary-color);
+}
+
+
+.container{
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+<h1> {
+    text-align: center;
+}
+
+article {
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    background-color: var(--primary-color);
+    padding: 10px;
+    border: 2px solid var(--secondary-color);
+}
+
+ol {
+    list-style-type: decimal;
+    margin-left: 20px;
+    margin-top: 10px;
+    align-items: center;
+    justify-content: center;
+        text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    background-color: var(--primary-color);
+    padding: 10px;
+    border: 2px solid var(--secondary-color);
+}
+
+section {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    background-color: var(--primary-color);
+    padding: 10px;
+    border: 2px solid var(--secondary-color);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+tbody, thead {
+    border: 2px solid var(--secondary-color);
+    padding: 10px;
+    background-color: var(--primary-color);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-top: 20px;   
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+th, td {
+    border: 1px solid var(--secondary-color);
+    padding: 10px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;    
+
+}
